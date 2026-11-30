@@ -17,3 +17,12 @@ paths = [
   '''(^|/)__snapshots__/''',
   '''\.lock$''',
 ]
+
+[[rules]]
+id = "generic-api-key"
+[[rules.allowlists]]
+description = "LLM Wiki librarian review idempotency keys (random request IDs)"
+condition = "AND"
+regexTarget = "match"
+regexes = ['''^idempotency_key"\s*:\s*"[A-Za-z0-9_-]+"?$''']
+paths = ['''(^|/)\.wanderloots-llm-wiki/durable/review/''']
