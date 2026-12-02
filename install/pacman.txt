@@ -97,6 +97,8 @@ mpv
 obs-studio
 telegram-desktop
 imagemagick
+remmina
+libvncserver
 
 # fonts
 ttf-monaspace-variable
