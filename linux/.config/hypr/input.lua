@@ -6,7 +6,7 @@ hl.config({
 		kb_layout = "us",
 		kb_variant = "",
 		kb_model = "",
-		kb_options = "",
+		kb_options = "caps:none",
 		kb_rules = "",
 
 		natural_scroll = true,
