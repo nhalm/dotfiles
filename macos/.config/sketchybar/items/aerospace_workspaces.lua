@@ -150,7 +150,7 @@ local focused_ws = nil
 -- workspaces), every window's app for the icons, and the focused window.
 local function refresh()
 	sbar.exec(
-		[[aerospace list-workspaces --all --format '%{workspace}	%{monitor-id}	%{workspace-is-focused}	%{workspace-is-visible}' 2>/dev/null]],
+		[[aerospace list-workspaces --all --format '%{workspace}	%{monitor-appkit-nsscreen-screens-id}	%{workspace-is-focused}	%{workspace-is-visible}' 2>/dev/null]],
 		function(ws_out)
 			local meta = {}
 			for line in (ws_out or ""):gmatch("[^\r\n]+") do
